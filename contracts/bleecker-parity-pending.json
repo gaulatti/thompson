@@ -1,0 +1,62 @@
+{
+  "$comment": "Bleecker exports that Thompson has not ported yet (gaulatti/bleecker#550). Strict parity accepts only the gaps listed here, and fails when a listed gap has been closed, so remove an entry when its port lands. A reason is required for each entry.",
+  "modules": {
+    "components/access-panel": "console component added in Bleecker 0.1.4x; native port pending",
+    "components/arm-take": "console component (bleecker#549); native port pending",
+    "components/cover-tile": "console component; native port pending",
+    "components/fader": "console component (bleecker#549); native port pending",
+    "components/key-cap": "keyboard map component (bleecker#549); no hardware keyboard on mobile, port pending",
+    "components/meter": "console component (bleecker#549); native port pending",
+    "components/notice": "console component; native port pending",
+    "components/on-air-strip": "console component (bleecker#549); native port pending",
+    "components/podcast-player": "web audio player; native port pending",
+    "components/row-actions": "console component; native port pending",
+    "components/segmented-filter": "console component (bleecker#549); native port pending",
+    "components/state-pill": "console component (bleecker#549); native port pending",
+    "components/transport": "console component (bleecker#549); native port pending",
+    "components/broadcast-header": "web broadcast overlay rendered in the studio browser source",
+    "components/broadcast-layout": "web broadcast overlay rendered in the studio browser source",
+    "components/chyron-holder": "web broadcast overlay rendered in the studio browser source",
+    "components/clock-widget": "web broadcast overlay rendered in the studio browser source",
+    "components/corner-bug": "web broadcast overlay rendered in the studio browser source",
+    "components/cronica-background": "web broadcast overlay rendered in the studio browser source",
+    "components/cronica-chyron": "web broadcast overlay rendered in the studio browser source",
+    "components/cronica-reiteramos": "web broadcast overlay rendered in the studio browser source",
+    "components/earone": "web broadcast overlay rendered in the studio browser source",
+    "components/fade-to-black": "web broadcast overlay rendered in the studio browser source",
+    "components/full-screen": "web broadcast overlay rendered in the studio browser source",
+    "components/live-indicator": "web broadcast overlay rendered in the studio browser source",
+    "components/logo-widget": "web broadcast overlay rendered in the studio browser source",
+    "components/lower-third": "web broadcast overlay rendered in the studio browser source",
+    "components/qr-code-widget": "web broadcast overlay rendered in the studio browser source",
+    "components/reloj-clone": "web broadcast overlay rendered in the studio browser source",
+    "components/reloj-digital-loop-clock": "web broadcast overlay rendered in the studio browser source",
+    "components/reloj-loop-clock": "web broadcast overlay rendered in the studio browser source",
+    "components/scene-notice": "web broadcast overlay rendered in the studio browser source",
+    "components/scene-transition-overlay": "web broadcast overlay rendered in the studio browser source",
+    "components/scoreboard": "web broadcast overlay rendered in the studio browser source",
+    "components/slideshow": "web broadcast overlay rendered in the studio browser source",
+    "components/stream-wall": "web broadcast overlay rendered in the studio browser source",
+    "components/ticker": "web broadcast overlay rendered in the studio browser source",
+    "components/video-stream": "web broadcast overlay rendered in the studio browser source",
+    "components/webrtc-guest-source": "WebRTC guest video for the studio browser source; web only"
+  },
+  "symbols": {
+    "components/drawer": {
+      "symbols": ["DrawerSheetProps", "DrawerDetailProps"],
+      "reason": "drawer sheet and detail variants (bleecker#549); native port pending"
+    },
+    "components/icon-button": {
+      "symbols": ["IconButtonTone"],
+      "reason": "icon button tones (bleecker#549); native port pending"
+    },
+    "components/status-badge": {
+      "symbols": ["StatusBadgeSize"],
+      "reason": "dense badge size (bleecker#550); native port pending"
+    },
+    "theme/types": {
+      "symbols": ["ControlledThemeProviderProps", "ThemeProviderOptions"],
+      "reason": "web theme provider options; Thompson's provider takes ThompsonProviderProps"
+    }
+  }
+}

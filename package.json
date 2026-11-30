@@ -119,7 +119,7 @@
     "react-native-webview": ">=13 <14"
   },
   "devDependencies": {
-    "@gaulatti/bleecker": "0.1.41",
+    "@gaulatti/bleecker": "0.1.64",
     "@types/react": "^19.2.18",
     "c8": "^12.0.0",
     "react": "19.2.3",
